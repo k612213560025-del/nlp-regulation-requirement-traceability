@@ -1,0 +1,30 @@
+{
+  "seed": 27112026,
+  "pool_depth": 20,
+  "random_depth": 10,
+  "rrf_k": 60,
+  "rerank_depth": 20,
+  "device": "cpu",
+  "batch_size": 1,
+  "python": "3.13.12",
+  "packages": {
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "sentence-transformers": "6.3.0"
+  },
+  "models": [
+    "BAAI/bge-m3",
+    "BAAI/bge-reranker-v2-m3"
+  ],
+  "input_hashes": {
+    "queries.csv": "1ed4944cd5ed7b54ca866e4976c19c8d4e8ab8145cfc238c5f30a521ea0ae60f",
+    "passages.csv": "cd7f039d084e06247df000dbb926b0091049f12c7d6ef4dc280eff6e57c001d6"
+  },
+  "ranking_hashes": {
+    "random": "7e7ef164fbec63fafff45b428feb2e86fd54e02dee5084bade1212dfeff95b9f",
+    "bm25": "49ae59ae7c20cfff5e743714f85d9cfd1cdd1c5ce4e0a5f8d23def1b5c9d1408",
+    "dense": "f1ef030199e1d54b9e62b9aab263d9e183e679544b79ea681916db475576e401",
+    "hybrid": "ab028986d179f1ca6dbeef45cdd337057a2cf79d20c6f4b8fe9ccce2358ff829",
+    "reranker": "675008c0de3a70ae3a82f1c158eafc8400fdea5e4f00dfde4e75ef06ae651381"
+  }
+}

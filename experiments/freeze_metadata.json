@@ -1,0 +1,11 @@
+{
+  "dataset": "KLTN-v2.0",
+  "researcher_confirmation": "2026-11-27: user confirmed sources",
+  "scope": "Input snapshot; researcher source confirmation, not independent legal validity certification",
+  "queries": 35,
+  "passages": 250,
+  "sha256": {
+    "queries.csv": "1ed4944cd5ed7b54ca866e4976c19c8d4e8ab8145cfc238c5f30a521ea0ae60f",
+    "passages.csv": "cd7f039d084e06247df000dbb926b0091049f12c7d6ef4dc280eff6e57c001d6"
+  }
+}
