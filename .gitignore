@@ -221,3 +221,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Restricted research data
+data/
+datasets/
+private_data/
+outputs/
+results/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# Confidential documents
+*.pdf
+*.docx
+
+# Credentials and environment
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+.venv/
+*.pyc
+
